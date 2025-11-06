@@ -1,0 +1,309 @@
+/* ======================  MOBILE  ========================= */
+@media (max-width: 768px) {
+
+    /* ===================== HERO / HEADER ===================== */
+    .hero-lp {
+        position: relative;
+        overflow: hidden;
+        border-bottom-left-radius: 0%;
+        border-bottom-right-radius: 0%;
+    }
+
+    .navbar {
+        margin: 0 2rem;
+    }
+
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    .menu,
+    .form-fields {
+        display: none;
+    }
+
+    .header-mobile {
+        display: flex;
+        background-color: #2d2d2d;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    .header-mobile h1 {
+        padding: 0 1.5rem;
+    }
+
+    .menu-toggle1,
+    .menu-toggle {
+        display: block;
+        color: white;
+        background-color: #2d2d2d;
+        border: none;
+        font-size: 1.5rem;
+    }
+
+    /* =========================== HERO =========================== */
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        margin: 0 2rem;
+        width: 200px;
+    }
+
+    .hero-text h2 {
+        font-size: 1.5rem;
+    }
+
+    .hero-text p {
+        font-size: 1rem;
+    }
+
+    .scroll img {
+        width: 2.5rem;
+    }
+
+    .logoImage {
+        position: absolute;
+        right: -13rem;
+        z-index: 0;
+    }
+
+    .logoImage img {
+        width: 28rem;
+    }
+
+    /* ======================= MOBILE MENU ======================== */
+    .mobile-menu {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: #DFBBFE;
+        width: 100vw;
+        height: 100vh;
+        overflow: hidden;
+        z-index: 9999;
+    }
+
+    .mobile-menu.active {
+        display: block;
+    }
+
+    .mobile-menu li {
+        margin: 1.5rem 0;
+    }
+
+    .mobile-menu img {
+        display: block;
+        margin: 5rem auto;
+    }
+
+    .mobile-menu a {
+        color: black;
+        font-size: 1.4rem;
+        font-weight: 600;
+        text-decoration: none;
+    }
+
+    /* ===================== FEATURED PRODUCTS ===================== */
+    .featured-products {
+        display: flex;
+        flex-direction: column;
+        gap: 1px;
+    }
+
+    .featured-products-text {
+        padding: 5px 20px;
+    }
+
+    .featured-products-text h2 {
+        font-size: 1.8rem;
+        line-height: 1.2;
+    }
+
+    .featured-products-text p {
+        margin-top: -0.8rem;
+        margin-bottom: 1px;
+        font-size: 1.1rem;
+        line-height: 1.2;
+    }
+
+    .container {
+        gap: 15px;
+    }
+
+    .card {
+        width: 85%;
+    }
+
+    .card-content h3 {
+        font-size: 1.5rem;
+    }
+
+    .card-content p {
+        font-size: 1.12rem;
+    }
+
+    /* ========================= GALLERY ========================== */
+    .gallery-section {
+        display: flex;
+        flex-direction: column;
+        margin: 3rem 1.7rem;
+    }
+
+    .gallery-item-large,
+    .gallery-item-top,
+    .gallery-item-bottom {
+        width: 100%;
+    }
+
+    .gallery-text h2 {
+        font-size: 1.8rem;
+    }
+
+    .gallery-text p {
+        font-size: 1.07rem;
+    }
+
+    /* ======================== APP SECTION ======================== */
+    .app-section {
+        flex-direction: column;
+        padding: 2rem;
+        margin: auto;
+        width: 75%;
+    }
+
+    .images-app {
+        display: flex;
+        flex-direction: column;
+        margin: 3rem auto 1rem;
+    }
+
+    .text-app h2 {
+        font-size: 1.8rem;
+        line-height: 1.1;
+    }
+
+    .text-app p {
+        font-size: 1.2rem;
+        line-height: 1.3;
+        margin-top: 10px;
+    }
+
+    /* ========================== PRODUCTS ========================= */
+    .products h1 {
+        font-size: 1.7rem;
+        margin: 4rem 1.7rem 1.5rem;
+    }
+
+    .row {
+        display: none;
+    }
+
+    .row-mobile {
+        list-style: none;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 0;
+    }
+
+    .products li {
+        padding: 0.5rem 1.5rem;
+        font-size: 1.2rem;
+        margin: 0 0.6rem;
+    }
+
+    /* ======================= CARD SECTION ======================== */
+    .card-section {
+        width: 90%;
+        padding: 0;
+        margin: 6rem auto;
+        gap: 1.2rem;
+    }
+
+    .text-card h1 {
+        font-size: 1.4rem;
+    }
+
+    .text-card p {
+        font-size: 1.1rem;
+    }
+
+    /* ============================ FORM =========================== */
+    .form-box {
+        flex-direction: column;
+    }
+
+    .illustration-container {
+        display: flex;
+        width: 135%;
+    }
+
+    .form {
+        width: 110%;
+        margin-left: -3rem;
+    }
+
+    .form h1 {
+        font-size: 1.5rem;
+        line-height: normal;
+    }
+
+    .form-fields-mobile {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .input {
+        width: 80%;
+        padding: 1rem;
+    }
+
+    .input-group {
+        flex-direction: column;
+    }
+
+    .input::placeholder {
+        font-size: 1rem;
+        font-weight: 300;
+    }
+
+    #resultado {
+        width: 80%;
+        padding: 1rem;
+        margin: 1.5rem 0;
+    }
+
+    #resultado::placeholder {
+        font-size: 1rem;
+        font-weight: 300;
+    }
+
+    .form-seguranca label {
+        font-size: 1.1rem;
+    }
+
+    .captcha {
+        margin: 1rem 2rem 0;
+        padding: 0 1rem;
+    }
+
+    .num1,
+    .num2 {
+        font-size: 1rem;
+    }
+
+    /* ========================== FOOTER ========================== */
+    .infos h1 {
+        font-size: 1.4rem;
+    }
+
+    .infos p {
+        font-size: 1rem;
+        line-height: normal;
+    }
+
+    .categories {
+        padding: 0 2rem;
+    }
+}
